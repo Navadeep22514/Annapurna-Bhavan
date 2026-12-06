@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dishes &amp; Prices — Annapurna Bhavan, Hyderabad</title>
+<meta name="description" content="Thirteen charcoal-fire plates from ₹189. Biryani, tandoor, coastal curries and desserts — all prices in rupees, taxes included.">
+<meta name="theme-color" content="#0b0906">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%230b0906'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23eda23c' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<input type="checkbox" id="nav-toggle" hidden>
+<div class="grain" aria-hidden="true"></div>
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">A</span>
+      <span class="brand-text">Annapurna Bhavan<em>Indian Kitchen · Hyderabad</em></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="dishes.html" aria-current="page">Dishes</a>
+      <a class="nav-link" href="orders.html">Orders</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-ghost btn-sm" href="tel:+919573579549">+91 9573579549</a>
+      <a class="btn btn-primary btn-sm" href="orders.html">Order <span class="btn-arrow">→</span></a>
+      <label class="burger" for="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </label>
+    </div>
+  </div>
+</header>
+
+<div class="drawer">
+  <a href="index.html">Home <span>01</span></a>
+  <a href="dishes.html" aria-current="page">Dishes <span>02</span></a>
+  <a href="orders.html">Orders <span>03</span></a>
+  <a href="contact.html">Contact <span>04</span></a>
+  <div class="drawer-foot">
+    <a class="btn btn-primary btn-sm" href="orders.html">Order now</a>
+    <a class="btn btn-outline btn-sm" href="tel:+919573579549">Call the kitchen</a>
+  </div>
+</div>
+
+<main>
+
+  <!-- ============================ PAGE HERO ============================ -->
+  <section class="page-hero page-hero--img">
+    <div class="page-hero-media">
+      <img src="assets/img/curry-bowls.jpg" alt="Copper bowls of curry with steamed rice on a wooden table">
+    </div>
+    <div class="shell">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <span>Dishes</span>
+      </nav>
+      <p class="eyebrow">The fire menu · 2026</p>
+      <h1>Thirteen plates.<br><em>Zero shortcuts.</em></h1>
+      <p>Everything is cooked to order over charcoal or in the clay oven. Prices are in rupees, include all taxes, and there is no service charge — ever.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="orders.html">Build your order <span class="btn-arrow">→</span></a>
+        <a class="btn btn-outline" href="#menu">Jump to the menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ MENU ============================ -->
+  <section class="section" id="menu">
+    <div class="shell">
+
+      <div class="legend reveal">
+        <span class="legend-item"><span class="heat" data-heat="1" aria-hidden="true"><i></i><i></i><i></i></span> Mild</span>
+        <span class="legend-item"><span class="heat" data-heat="2" aria-hidden="true"><i></i><i></i><i></i></span> Medium</span>
+        <span class="legend-item"><span class="heat" data-heat="3" aria-hidden="true"><i></i><i></i><i></i></span> Fire</span>
+        <span class="legend-item"><span class="diet" aria-hidden="true">Veg</span> Vegetarian</span>
+        <span class="legend-item"><span class="diet" data-diet="nonveg" aria-hidden="true">Non-veg</span> Non-vegetarian</span>
+        <span class="legend-item">Prices include GST · ₹ no hidden charge</span>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter dishes by course">
+        <input class="filter-input" type="radio" name="cat" id="f-all" checked>
+        <input class="filter-input" type="radio" name="cat" id="f-starters">
+        <input class="filter-input" type="radio" name="cat" id="f-tandoor">
+        <input class="filter-input" type="radio" name="cat" id="f-mains">
+        <input class="filter-input" type="radio" name="cat" id="f-rice">
+        <input class="filter-input" type="radio" name="cat" id="f-dessert">
+        <input class="filter-input" type="radio" name="cat" id="f-drinks">
+
+        <label class="filter-chip" for="f-all">Everything <span class="count">13</span></label>
+        <label class="filter-chip" for="f-starters">Small plates <span class="count">2</span></label>
+        <label class="filter-chip" for="f-tandoor">Tandoor <span class="count">2</span></label>
+        <label class="filter-chip" for="f-mains">Mains <span class="count">3</span></label>
+        <label class="filter-chip" for="f-rice">Rice &amp; biryani <span class="count">2</span></label>
+        <label class="filter-chip" for="f-dessert">Dessert <span class="count">2</span></label>
+        <label class="filter-chip" for="f-drinks">Drinks <span class="count">2</span></label>
+
+        <span class="menu-count">Tap a course to filter</span>
+      </div>
+
+      <div class="dish-grid stagger">
+
+        <!-- SMALL PLATES -->
+        <article class="dish" data-cat="starters">
+          <div class="dish-media">
+            <img src="assets/img/samosa.jpg" alt="Three golden samosas with green chutney and green chilli">
+            <span class="dish-flag">Bestseller</span>
+            <span class="dish-price">₹249</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Samosa Chaat</h3>
+              <span class="heat" data-heat="2" aria-label="Medium heat"><i></i><i></i><i></i></span>
+            </div>
+            <p class="dish-desc">Crushed potato samosas, cold yoghurt, tamarind and mint chutney, pomegranate and a blizzard of sev.</p>
+            <div class="dish-foot">
+              <span class="diet">Veg · 4 pieces</span>
+              <a class="add-btn" href="orders.html">Add <span aria-hidden="true">+</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="starters">
+          <div class="dish-media">
+            <img src="assets/img/pav-bhaji.jpg" alt="Pav bhaji with a tray of buttered pav buns">
+            <span class="dish-price">₹199</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>House Pav Bhaji</h3>
+              <span class="heat" data-heat="1" aria-label="Mild heat"><i></i><i></i><i></i></span>
+            </div>
+            <p class="dish-desc">Griddle-mashed vegetables, hand-churned butter, and four pav toasted in the same butter. Ask for extra lime.</p>
+            <div class="dish-foot">
+              <span class="diet">Veg</span>
+              <a class="add-btn" href="orders.html">Add <span aria-hidden="true">+</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="drinks">
+          <div class="dish-media">
+            <img src="assets/img/mocktail.jpg" alt="A tall glass of orange cooler with a lemon slice">
+            <span class="dish-flag">No alcohol</span>
+            <span class="dish-price">₹189</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Kesar Orange Cooler</h3>
+              <span class="heat" data-heat="0" aria-label="No heat"><i></i><i></i><i></i></span>
+            </div>
+            <p class="dish-desc">Cold-pressed orange, saffron syrup, black salt and soda. The only thing on the menu that fights the chilli.</p>
+            <div class="dish-foot">
+              <span class="diet">Veg · 350 ml</span>
+              <a class="add-btn" href="orders.html">Add <span aria-hidden="true">+</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- TANDOOR -->
+        <article class="dish" data-cat="tandoor">
+          <div class="dish-media">
+            <img src="assets/img/paneer-tikka.jpg" alt="Paneer tikka cubes with peppers on a sizzling iron platter">
+            <span class="dish-flag">Most loved veg</span>
+            <span class="dish-price">₹349</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Paneer Tikka Angaar</h3>
+              <span class="heat" data-heat="2" aria-label="Medium heat"><i></i><i></i><i></i></span>
+            </div>
+            <p class="dish-desc">Hand-churned paneer in a mustard-oil and hung-curd marinade, blistered until the edges go black.</p>
+            <div class="dish-foot">
+              <span class="diet">Veg · 6 cubes</span>
+              <a class="add-btn" href="orders.html">Add <span aria-hidden="true">+</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="tandoor">
+          <div class="dish-media">
+            <img src="assets/img/ribs.jpg" alt="Charcoal ribs glazed dark with pickles and fries">
+            <span class="dish-flag">Chef's pick</span>
+            <span class="dish-price">₹649</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Charcoal Ribs</h3>
+              <span class="heat" data-heat="2" aria-label="Medium heat"><i></i><i></i><i></i></span>
+            </div>
+            <p class="dish-desc">Twelve-hour dry rub, four hours over the pit, finished with a jaggery-and-kokum glaze. Served with house pickles.</p>
+            <div class="dish-foot">
+              <span class="diet" data-diet="nonveg">Non-veg · 500 g</span>
+              <a class="add-btn" href="orders.html">Add <span aria-hidden="true">+</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- MAINS -->
+        <article class="dish" data-cat="mains">
+          <div class="dish-media">
+            <img src="assets/img/butter-chicken.jpg" alt="Butter chicken in a tomato gravy with butter naan">
+            <span class="dish-flag">House classic</span>
+            <span class="dish-price">₹389</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Butter Chicken</h3>
+              <span class="heat" data-heat="1" aria-label="Mild heat"><i></i><i></i><i></i></span>
+            </div>
+            <p class="dish-desc">Tandoori chicken folded into a tomato-cashew gravy finished with white butter. Naan not included — order it.</p>
+            <div class="dish-foot">
+              <span class="diet" data-diet="nonveg">Non-veg</span>
+              <a class="add-btn" href="orders.html">Add <span aria-hidden="true">+</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="mains">
+          <div class="dish-media">
+            <img src="assets/img/seafood.jpg" alt="Butterflied grilled prawns with salad and dip">
+            <span class="dish-price">₹449</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Malabar Prawn Moilee</h3>
+              <span class="heat" data-heat="2" aria-label="Medium heat"><i></i><i></i><i></i></span>
+            </div>
+            <p class="dish-desc">Tiger prawns simmered in first-press coconut milk, green chilli and curry leaf. Sharp, sweet, coastal.</p>
+            <div class="dish-foot">
+              <span class="diet" data-diet="nonveg">Non-veg · 6 prawns</span>
+              <a class="add-btn" href="orders.html">Add <span aria-hidden="true">+</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="mains">
+          <div class="dish-media">
+            <img src="assets/img/paneer-kadai.jpg" alt="Kadai paneer in a copper handi with rice and papad">
+            <span class="dish-price">₹329</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Kadai Paneer</h3>
+              <span class="heat" data-heat="2" aria-label="Medium heat"><i></i><i></i><i></i></span>
+            </div>
+            <p class="dish-desc">Paneer, peppers and onion tossed in a kadai masala we pound by hand each morning. Jain version available.</p>
+            <div class="dish-foot">
+              <span class="diet">Veg · Jain option</span>
+              <a class="add-btn" href="orders.html">Add <span aria-hidden="true">+</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- RICE -->
+        <article class="dish" data-cat="rice">
+          <div class="dish-media">
+            <img src="assets/img/biryani.jpg" alt="Chicken dum biryani with saffron rice, cucumber and raita">
+            <span class="dish-flag">Most ordered</span>
+            <span class="dish-price">₹429</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Chicken Dum Biryani</h3>
+              <span class="heat" data-heat="2" aria-label="Medium heat"><i></i><i></i><i></i></span>
+            </div>
+            <p class="dish-desc">Aged basmati and saffron layered with Deccan-style chicken, sealed under dough, finished on dum. Raita included.</p>
+            <div class="dish-foot">
+              <span class="diet" data-diet="nonveg">Non-veg · serves 1–2</span>
+              <a class="add-btn" href="orders.html">Add <span aria-hidden="true">+</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="rice">
+          <div class="dish-media">
+            <img src="assets/img/fried-rice.jpg" alt="Burnt garlic fried rice with peas and spring onion">
+            <span class="dish-price">₹279</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Burnt Garlic Fried Rice</h3>
+              <span class="heat" data-heat="1" aria-label="Mild heat"><i></i><i></i><i></i></span>
+            </div>
+            <p class="dish-desc">Wok-tossed rice with crisp garlic chips, spring onion and a hit of white pepper. The quiet hero of the menu.</p>
+            <div class="dish-foot">
+              <span class="diet">Veg</span>
+              <a class="add-btn" href="orders.html">Add <span aria-hidden="true">+</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- DESSERT -->
+        <article class="dish" data-cat="dessert">
+          <div class="dish-media">
+            <img src="assets/img/tiramisu.jpg" alt="A slice of tiramisu dusted with cocoa on a patterned plate">
+            <span class="dish-flag">New</span>
+            <span class="dish-price">₹299</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Tiramisu, house style</h3>
+              <span class="heat" data-heat="0" aria-label="No heat"><i></i><i></i><i></i></span>
+            </div>
+            <p class="dish-desc">Mascarpone and filter-coffee soak, dark cocoa, a pinch of cardamom. Made in small trays, gone by 10 pm.</p>
+            <div class="dish-foot">
+              <span class="diet">Veg · contains egg</span>
+              <a class="add-btn" href="orders.html">Add <span aria-hidden="true">+</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="dessert">
+          <div class="dish-media">
+            <img src="assets/img/cake.jpg" alt="Chocolate ganache cake with piped frosting">
+            <span class="dish-price">₹249</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Chocolate Ganache Cake</h3>
+              <span class="heat" data-heat="0" aria-label="No heat"><i></i><i></i><i></i></span>
+            </div>
+            <p class="dish-desc">Four layers, 62% dark chocolate, salted ganache drip. Whole cakes available with 24 hours notice.</p>
+            <div class="dish-foot">
+              <span class="diet">Veg</span>
+              <a class="add-btn" href="orders.html">Add <span aria-hidden="true">+</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- DRINKS (bar) -->
+        <article class="dish" data-cat="drinks">
+          <div class="dish-media">
+            <img src="assets/img/cocktails.jpg" alt="Three cocktails lined up on the bar">
+            <span class="dish-flag">Bar · 21+</span>
+            <span class="dish-price">₹499</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Smoked Negroni</h3>
+              <span class="heat" data-heat="1" aria-label="Mild heat"><i></i><i></i><i></i></span>
+            </div>
+            <p class="dish-desc">Gin, Campari and sweet vermouth stirred with a charred cinnamon stick. Bitter, orange-oiled, very cold.</p>
+            <div class="dish-foot">
+              <span class="diet" data-diet="bar">Contains alcohol</span>
+              <a class="add-btn" href="orders.html">Add <span aria-hidden="true">+</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROMO TILE -->
+        <article class="promo-tile">
+          <img src="assets/img/plates-dark.jpg" alt="A spread of small plates on a wooden table">
+          <h3>The Chef's Table</h3>
+          <p>Six courses, chosen by the kitchen that morning, cooked in front of you at the pit. Two seatings a night.</p>
+          <span class="promo-price">₹1,499 per person</span>
+          <div class="cta-row" style="margin-top:0.6rem">
+            <a class="btn btn-primary btn-sm" href="contact.html">Reserve a seat <span class="btn-arrow">→</span></a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="legend reveal" style="margin-top:2.2rem;margin-bottom:0">
+        <span class="legend-item">Allergens? Tell us when you order — the kitchen adapts most dishes.</span>
+        <span class="legend-item">No onion-garlic and Jain preparations available on request.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ CTA ============================ -->
+  <section class="section" style="padding-top:0">
+    <div class="shell">
+      <div class="cta-panel reveal">
+        <div class="cta-grid">
+          <div>
+            <p class="eyebrow">Next step</p>
+            <h2>Pick your plates.<br><em>We'll do the rest.</em></h2>
+            <p>Build an order with live rupee totals, or take a table and let the kitchen decide.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary btn-lg btn-block" href="orders.html">Start an order <span class="btn-arrow">→</span></a>
+            <a class="btn btn-outline btn-lg btn-block" href="contact.html">Book a table</a>
+            <p class="cta-note">Delivery in 30 min · Free over ₹499</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">A</span>
+          <span class="brand-text">Annapurna Bhavan<em>Indian Kitchen · Hyderabad</em></span>
+        </a>
+        <p>A charcoal-fire Indian kitchen in Hyderabad. Hand-ground masalas, coastal catch and a pit that has not gone cold since 2016.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">Ig</a>
+          <a href="#" aria-label="Facebook">Fb</a>
+          <a href="#" aria-label="WhatsApp">Wa</a>
+          <a href="#" aria-label="Zomato">Zo</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dishes.html">Dishes &amp; prices</a></li>
+          <li><a href="orders.html">Build an order</a></li>
+          <li><a href="contact.html">Contact &amp; bookings</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <ul>
+          <li>Hyderabad, Telangana</li>
+          <li>India</li>
+          <li><a href="tel:+919573579549">+91 9573579549</a></li>
+          <li><a href="mailto:navadeepctrl@gmail.com">navadeepctrl@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <ul>
+          <li>Mon – Thu · 12 pm – 12 am</li>
+          <li>Fri – Sat · 12 pm – 1 am</li>
+          <li>Sunday · 11 am – 12 am</li>
+          <li>Delivery until 15 min before close</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-wordmark" aria-hidden="true">Annapurna Bhavan</div>
+
+  <div class="shell footer-bottom">
+    <span>© 2026 Annapurna Bhavan <span class="dot">·</span> All prices in Indian rupees, inclusive of taxes.</span>
+    <span>Made with fire <span class="dot">·</span> Hyderabad, Telangana</span>
+  </div>
+</footer>
+</body>
+</html>

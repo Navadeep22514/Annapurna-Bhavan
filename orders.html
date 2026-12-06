@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orders — Build your tray · Annapurna Bhavan</title>
+<meta name="description" content="Build an Annapurna Bhavan order: pick plates, watch the rupee total update live, choose delivery or pickup. Delivery across Hyderabad in 30 minutes.">
+<meta name="theme-color" content="#0b0906">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%230b0906'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23eda23c' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<input type="checkbox" id="nav-toggle" hidden>
+
+<!-- clipped elements that feed the CSS counters -->
+<div class="sum-sources" aria-hidden="true">
+  <span class="sum" data-key="d1"></span>
+  <span class="sum" data-key="d2"></span>
+  <span class="sum" data-key="d3"></span>
+  <span class="sum" data-key="d4"></span>
+  <span class="sum" data-key="d5"></span>
+  <span class="sum" data-key="d6"></span>
+  <span class="sum" data-key="d7"></span>
+  <span class="sum" data-key="d8"></span>
+  <span class="sum" data-key="d9"></span>
+  <span class="sum" data-key="d10"></span>
+  <span class="sum" data-key="d11"></span>
+  <span class="sum" data-key="d12"></span>
+  <span class="sum" data-key="d13"></span>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">A</span>
+      <span class="brand-text">Annapurna Bhavan<em>Indian Kitchen · Hyderabad</em></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="dishes.html">Dishes</a>
+      <a class="nav-link" href="orders.html" aria-current="page">Orders</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-ghost btn-sm" href="tel:+919573579549">+91 9573579549</a>
+      <a class="btn btn-primary btn-sm" href="#tray">Your tray <span class="btn-arrow">↓</span></a>
+      <label class="burger" for="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </label>
+    </div>
+  </div>
+</header>
+
+<div class="drawer">
+  <a href="index.html">Home <span>01</span></a>
+  <a href="dishes.html">Dishes <span>02</span></a>
+  <a href="orders.html" aria-current="page">Orders <span>03</span></a>
+  <a href="contact.html">Contact <span>04</span></a>
+  <div class="drawer-foot">
+    <a class="btn btn-primary btn-sm" href="#tray">Go to tray</a>
+    <a class="btn btn-outline btn-sm" href="tel:+919573579549">Call the kitchen</a>
+  </div>
+</div>
+
+<main>
+
+  <!-- ============================ PAGE HERO ============================ -->
+  <section class="page-hero page-hero--img">
+    <div class="page-hero-media">
+      <img src="assets/img/plates-dark.jpg" alt="Small plates spread across a dark wooden table">
+    </div>
+    <div class="shell">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <span>Orders</span>
+      </nav>
+      <p class="eyebrow">Delivery · Pickup · Dine-in</p>
+      <h1>Build your<br><em>tray.</em></h1>
+      <p>Tap the plus on anything you want. The total on the right adds itself up in rupees — no refresh, no script, no surprises. Free delivery over ₹499.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#tray">See your total <span class="btn-arrow">↓</span></a>
+        <a class="btn btn-outline" href="dishes.html">Read the menu notes</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ ORDER BUILDER ============================ -->
+  <section class="section" id="tray">
+    <div class="shell order-layout">
+
+      <!-- ---------- picker ---------- -->
+      <div class="picker">
+        <div class="dish-checks">
+          <input class="dish-check" type="checkbox" id="d1">
+          <input class="dish-check" type="checkbox" id="d2">
+          <input class="dish-check" type="checkbox" id="d3">
+          <input class="dish-check" type="checkbox" id="d4">
+          <input class="dish-check" type="checkbox" id="d5">
+          <input class="dish-check" type="checkbox" id="d6">
+          <input class="dish-check" type="checkbox" id="d7">
+          <input class="dish-check" type="checkbox" id="d8">
+          <input class="dish-check" type="checkbox" id="d9">
+          <input class="dish-check" type="checkbox" id="d10">
+          <input class="dish-check" type="checkbox" id="d11">
+          <input class="dish-check" type="checkbox" id="d12">
+          <input class="dish-check" type="checkbox" id="d13">
+        </div>
+
+        <div class="picker-group">
+          <h3>Small plates</h3>
+
+          <label class="pick" for="d1">
+            <img src="assets/img/samosa.jpg" alt="Samosa chaat">
+            <span class="pick-info">
+              <span class="pick-name">Samosa Chaat</span>
+              <span class="pick-desc">Yoghurt, tamarind, mint, sev · veg</span>
+            </span>
+            <span class="pick-right">
+              <span class="pick-price">₹249</span>
+              <span class="pick-toggle" aria-hidden="true">+</span>
+            </span>
+          </label>
+
+          <label class="pick" for="d2">
+            <img src="assets/img/pav-bhaji.jpg" alt="Pav bhaji">
+            <span class="pick-info">
+              <span class="pick-name">House Pav Bhaji</span>
+              <span class="pick-desc">Griddled vegetables, butter-toasted pav · veg</span>
+            </span>
+            <span class="pick-right">
+              <span class="pick-price">₹199</span>
+              <span class="pick-toggle" aria-hidden="true">+</span>
+            </span>
+          </label>
+        </div>
+
+        <div class="picker-group">
+          <h3>From the tandoor</h3>
+
+          <label class="pick" for="d3">
+            <img src="assets/img/paneer-tikka.jpg" alt="Paneer tikka">
+            <span class="pick-info">
+              <span class="pick-name">Paneer Tikka Angaar</span>
+              <span class="pick-desc">Hung curd, mustard oil, charred pepper · veg</span>
+            </span>
+            <span class="pick-right">
+              <span class="pick-price">₹349</span>
+              <span class="pick-toggle" aria-hidden="true">+</span>
+            </span>
+          </label>
+
+          <label class="pick" for="d4">
+            <img src="assets/img/ribs.jpg" alt="Charcoal ribs">
+            <span class="pick-info">
+              <span class="pick-name">Charcoal Ribs</span>
+              <span class="pick-desc">12-hour rub, jaggery glaze, house pickles</span>
+            </span>
+            <span class="pick-right">
+              <span class="pick-price">₹649</span>
+              <span class="pick-toggle" aria-hidden="true">+</span>
+            </span>
+          </label>
+        </div>
+
+        <div class="picker-group">
+          <h3>Mains</h3>
+
+          <label class="pick" for="d5">
+            <img src="assets/img/butter-chicken.jpg" alt="Butter chicken">
+            <span class="pick-info">
+              <span class="pick-name">Butter Chicken</span>
+              <span class="pick-desc">Tomato, cashew, white butter · naan extra</span>
+            </span>
+            <span class="pick-right">
+              <span class="pick-price">₹389</span>
+              <span class="pick-toggle" aria-hidden="true">+</span>
+            </span>
+          </label>
+
+          <label class="pick" for="d6">
+            <img src="assets/img/seafood.jpg" alt="Prawn moilee">
+            <span class="pick-info">
+              <span class="pick-name">Malabar Prawn Moilee</span>
+              <span class="pick-desc">Coconut milk, green chilli, curry leaf</span>
+            </span>
+            <span class="pick-right">
+              <span class="pick-price">₹449</span>
+              <span class="pick-toggle" aria-hidden="true">+</span>
+            </span>
+          </label>
+
+          <label class="pick" for="d7">
+            <img src="assets/img/paneer-kadai.jpg" alt="Kadai paneer">
+            <span class="pick-info">
+              <span class="pick-name">Kadai Paneer</span>
+              <span class="pick-desc">Hand-pounded masala, peppers · Jain option</span>
+            </span>
+            <span class="pick-right">
+              <span class="pick-price">₹329</span>
+              <span class="pick-toggle" aria-hidden="true">+</span>
+            </span>
+          </label>
+        </div>
+
+        <div class="picker-group">
+          <h3>Rice &amp; biryani</h3>
+
+          <label class="pick" for="d8">
+            <img src="assets/img/biryani.jpg" alt="Chicken dum biryani">
+            <span class="pick-info">
+              <span class="pick-name">Chicken Dum Biryani</span>
+              <span class="pick-desc">Saffron, dough-sealed, raita included</span>
+            </span>
+            <span class="pick-right">
+              <span class="pick-price">₹429</span>
+              <span class="pick-toggle" aria-hidden="true">+</span>
+            </span>
+          </label>
+
+          <label class="pick" for="d9">
+            <img src="assets/img/fried-rice.jpg" alt="Burnt garlic fried rice">
+            <span class="pick-info">
+              <span class="pick-name">Burnt Garlic Fried Rice</span>
+              <span class="pick-desc">Garlic chips, spring onion, white pepper · veg</span>
+            </span>
+            <span class="pick-right">
+              <span class="pick-price">₹279</span>
+              <span class="pick-toggle" aria-hidden="true">+</span>
+            </span>
+          </label>
+        </div>
+
+        <div class="picker-group">
+          <h3>Dessert</h3>
+
+          <label class="pick" for="d11">
+            <img src="assets/img/tiramisu.jpg" alt="Tiramisu">
+            <span class="pick-info">
+              <span class="pick-name">Tiramisu, house style</span>
+              <span class="pick-desc">Mascarpone, filter coffee, cocoa · veg</span>
+            </span>
+            <span class="pick-right">
+              <span class="pick-price">₹299</span>
+              <span class="pick-toggle" aria-hidden="true">+</span>
+            </span>
+          </label>
+
+          <label class="pick" for="d12">
+            <img src="assets/img/cake.jpg" alt="Chocolate ganache cake">
+            <span class="pick-info">
+              <span class="pick-name">Chocolate Ganache Cake</span>
+              <span class="pick-desc">Four layers, 62% dark chocolate · veg</span>
+            </span>
+            <span class="pick-right">
+              <span class="pick-price">₹249</span>
+              <span class="pick-toggle" aria-hidden="true">+</span>
+            </span>
+          </label>
+        </div>
+
+        <div class="picker-group">
+          <h3>Drinks</h3>
+
+          <label class="pick" for="d10">
+            <img src="assets/img/mocktail.jpg" alt="Orange cooler">
+            <span class="pick-info">
+              <span class="pick-name">Kesar Orange Cooler</span>
+              <span class="pick-desc">Orange, saffron, black salt, soda · 350 ml</span>
+            </span>
+            <span class="pick-right">
+              <span class="pick-price">₹189</span>
+              <span class="pick-toggle" aria-hidden="true">+</span>
+            </span>
+          </label>
+
+          <label class="pick" for="d13">
+            <img src="assets/img/cocktails.jpg" alt="Cocktails">
+            <span class="pick-info">
+              <span class="pick-name">Smoked Negroni</span>
+              <span class="pick-desc">Gin, Campari, vermouth, charred cinnamon · 21+</span>
+            </span>
+            <span class="pick-right">
+              <span class="pick-price">₹499</span>
+              <span class="pick-toggle" aria-hidden="true">+</span>
+            </span>
+          </label>
+        </div>
+
+        <div class="legend" style="margin-top:2rem">
+          <span class="legend-item">Tap a plate again to take it out of the tray.</span>
+          <span class="legend-item">Allergens and Jain requests: leave a note at checkout.</span>
+        </div>
+      </div>
+
+      <!-- ---------- tray ---------- -->
+      <aside class="tray" aria-label="Your tray">
+        <div class="tray-head">
+          <h2>Your tray</h2>
+          <span class="tray-count"></span>
+        </div>
+
+        <div class="tray-body">
+          <p class="tray-empty">
+            <strong>Nothing in the tray yet.</strong>
+            Add a plate or two — the total works itself out.
+          </p>
+
+          <div class="tray-row" data-key="d1"><span class="r-name">Samosa Chaat</span><span class="r-price">₹249</span></div>
+          <div class="tray-row" data-key="d2"><span class="r-name">House Pav Bhaji</span><span class="r-price">₹199</span></div>
+          <div class="tray-row" data-key="d3"><span class="r-name">Paneer Tikka Angaar</span><span class="r-price">₹349</span></div>
+          <div class="tray-row" data-key="d4"><span class="r-name">Charcoal Ribs</span><span class="r-price">₹649</span></div>
+          <div class="tray-row" data-key="d5"><span class="r-name">Butter Chicken</span><span class="r-price">₹389</span></div>
+          <div class="tray-row" data-key="d6"><span class="r-name">Malabar Prawn Moilee</span><span class="r-price">₹449</span></div>
+          <div class="tray-row" data-key="d7"><span class="r-name">Kadai Paneer</span><span class="r-price">₹329</span></div>
+          <div class="tray-row" data-key="d8"><span class="r-name">Chicken Dum Biryani</span><span class="r-price">₹429</span></div>
+          <div class="tray-row" data-key="d9"><span class="r-name">Burnt Garlic Fried Rice</span><span class="r-price">₹279</span></div>
+          <div class="tray-row" data-key="d10"><span class="r-name">Kesar Orange Cooler</span><span class="r-price">₹189</span></div>
+          <div class="tray-row" data-key="d11"><span class="r-name">Tiramisu, house style</span><span class="r-price">₹299</span></div>
+          <div class="tray-row" data-key="d12"><span class="r-name">Chocolate Ganache Cake</span><span class="r-price">₹249</span></div>
+          <div class="tray-row" data-key="d13"><span class="r-name">Smoked Negroni</span><span class="r-price">₹499</span></div>
+        </div>
+
+        <div class="tray-total-row">
+          <span>Subtotal</span>
+          <span class="tray-total"></span>
+        </div>
+        <p class="tray-fine">Taxes included. Delivery ₹39 — free over ₹499. No service charge, ever.</p>
+
+        <div class="mode" role="group" aria-label="Delivery or pickup">
+          <input class="filter-input" type="radio" name="mode" id="mode-delivery" checked>
+          <input class="filter-input" type="radio" name="mode" id="mode-pickup">
+          <label class="mode-label" for="mode-delivery">Delivery</label>
+          <label class="mode-label" for="mode-pickup">Pickup</label>
+        </div>
+        <p class="mode-note" aria-live="polite"></p>
+
+        <div class="tray-actions">
+          <label class="btn btn-primary btn-lg btn-block" for="order-confirm">Place order <span class="btn-arrow">→</span></label>
+          <a class="btn btn-outline btn-block" href="contact.html">Order for a table instead</a>
+        </div>
+        <p class="tray-fine">Pay on delivery: UPI, card or cash. This is a front-end demo — no payment is taken.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============================ HOW IT WORKS ============================ -->
+  <section class="section" style="padding-top:0">
+    <div class="shell">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Good to know</p>
+          <h2 class="section-title">From the pit<br><em>to your door.</em></h2>
+        </div>
+      </div>
+      <div class="band-grid">
+        <div class="band-cell">
+          <div class="band-icon" aria-hidden="true">01</div>
+          <h3>We only deliver 3.5 km out</h3>
+          <p>Banjara Hills, Jubilee Hills and Gachibowli. Anything further and the food stops being worth it — that's the whole rule.</p>
+        </div>
+        <div class="band-cell">
+          <div class="band-icon" aria-hidden="true">02</div>
+          <h3>30 minutes, or we call</h3>
+          <p>Our average is 28 minutes. If the kitchen is slammed, we ring you before you have to ring us.</p>
+        </div>
+        <div class="band-cell">
+          <div class="band-icon" aria-hidden="true">03</div>
+          <h3>Pickup saves ₹39</h3>
+          <p>Order for pickup and collect from the counter in 18 minutes. Chai on the house while you wait.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- confirmation sheet (CSS only) -->
+<input class="dish-checks" type="checkbox" id="order-confirm">
+<div class="order-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+  <div class="order-sheet-card">
+    <div class="tick" aria-hidden="true">✓</div>
+    <h2 id="sheet-title">The kitchen has it.</h2>
+    <p>Your tray comes to <strong class="tray-total"></strong>, taxes included. We'd call you to confirm the address and the spice level.</p>
+    <small>Demo interface — no order is placed and no payment is taken.</small>
+    <label class="btn btn-outline btn-block" for="order-confirm" style="margin-top:1.3rem">Back to the tray</label>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">A</span>
+          <span class="brand-text">Annapurna Bhavan<em>Indian Kitchen · Hyderabad</em></span>
+        </a>
+        <p>A charcoal-fire Indian kitchen in Hyderabad. Hand-ground masalas, coastal catch and a pit that has not gone cold since 2016.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">Ig</a>
+          <a href="#" aria-label="Facebook">Fb</a>
+          <a href="#" aria-label="WhatsApp">Wa</a>
+          <a href="#" aria-label="Zomato">Zo</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dishes.html">Dishes &amp; prices</a></li>
+          <li><a href="orders.html">Build an order</a></li>
+          <li><a href="contact.html">Contact &amp; bookings</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <ul>
+          <li>Hyderabad, Telangana</li>
+          <li>India</li>
+          <li><a href="tel:+919573579549">+91 9573579549</a></li>
+          <li><a href="mailto:navadeepctrl@gmail.com">navadeepctrl@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <ul>
+          <li>Mon – Thu · 12 pm – 12 am</li>
+          <li>Fri – Sat · 12 pm – 1 am</li>
+          <li>Sunday · 11 am – 12 am</li>
+          <li>Delivery until 15 min before close</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-wordmark" aria-hidden="true">Annapurna Bhavan</div>
+
+  <div class="shell footer-bottom">
+    <span>© 2026 Annapurna Bhavan <span class="dot">·</span> All prices in Indian rupees, inclusive of taxes.</span>
+    <span>Made with fire <span class="dot">·</span> Hyderabad, Telangana</span>
+  </div>
+</footer>
+</body>
+</html>
